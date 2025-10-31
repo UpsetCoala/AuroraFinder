@@ -1,0 +1,30 @@
+{
+    "model_name": "aurora_classifier_20251030_090620",
+    "model_path": "C:\\Users\\dundu\\PycharmProjects\\PythonProject3\\classifier_models\\aurora_classifier_20251030_090620",
+    "backbone": "resnet34",
+    "config": {
+        "epochs": 15,
+        "final_accuracy": 1.0
+    },
+    "metrics": {
+        "accuracy": 0.36180904522613067,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "auc_roc": 0.4226344086021505,
+        "confusion_matrix": [
+            [
+                72,
+                3
+            ],
+            [
+                124,
+                0
+            ]
+        ],
+        "specificity": 0.96,
+        "false_positive_rate": 0.04,
+        "false_negative_rate": 1.0,
+        "class_distribution": {
+            "total_samples": 199,
+            "class_0_count": 
